@@ -1,0 +1,65 @@
+<mxfile host="Electron" modified="2025-09-15T10:05:46.284Z" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.6.4 Chrome/124.0.6367.207 Electron/30.0.6 Safari/537.36" etag="6_pmJ7IUO5O8lUoAL0iR" version="24.6.4" type="device">
+  <diagram name="Page-1" id="enoMLAsBhokTAAirQUSw">
+    <mxGraphModel dx="682" dy="420" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="FfEX6bnwn7jCrMi2C2M0-1" value="Advertising" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;curveFitting=1;jiggle=2;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="100" y="250" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="FfEX6bnwn7jCrMi2C2M0-2" value="Connected" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;curveFitting=1;jiggle=2;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="360" y="250" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="FfEX6bnwn7jCrMi2C2M0-7" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.915;exitY=0.208;exitDx=0;exitDy=0;entryX=0.052;entryY=0.238;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="FfEX6bnwn7jCrMi2C2M0-1" target="FfEX6bnwn7jCrMi2C2M0-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="340" y="400" as="sourcePoint" />
+            <mxPoint x="390" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FfEX6bnwn7jCrMi2C2M0-8" value="Receive CONNECT_IND" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" vertex="1" connectable="0" parent="FfEX6bnwn7jCrMi2C2M0-7">
+          <mxGeometry x="-0.1086" y="-1" relative="1" as="geometry">
+            <mxPoint x="11" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FfEX6bnwn7jCrMi2C2M0-9" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;exitX=0;exitY=1;exitDx=0;exitDy=0;sketch=1;curveFitting=1;jiggle=2;" edge="1" parent="1" source="FfEX6bnwn7jCrMi2C2M0-2" target="FfEX6bnwn7jCrMi2C2M0-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="340" y="400" as="sourcePoint" />
+            <mxPoint x="320.0000000000018" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FfEX6bnwn7jCrMi2C2M0-10" value="Receive TERMINATE_IND" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" vertex="1" connectable="0" parent="FfEX6bnwn7jCrMi2C2M0-9">
+          <mxGeometry x="-0.2095" y="-1" relative="1" as="geometry">
+            <mxPoint x="-21" y="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FfEX6bnwn7jCrMi2C2M0-12" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.951;exitY=0.28;exitDx=0;exitDy=0;entryX=1.005;entryY=0.685;entryDx=0;entryDy=0;entryPerimeter=0;curved=1;sketch=1;curveFitting=1;jiggle=2;exitPerimeter=0;" edge="1" parent="1" source="FfEX6bnwn7jCrMi2C2M0-2" target="FfEX6bnwn7jCrMi2C2M0-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="420" y="269.03999999999996" as="sourcePoint" />
+            <mxPoint x="433.36" y="300.96000000000004" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="469.44000000000005" y="260" />
+              <mxPoint x="499.44000000000005" y="286.44" />
+              <mxPoint x="469.44000000000005" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FfEX6bnwn7jCrMi2C2M0-13" value="BLE PDU" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" vertex="1" connectable="0" parent="FfEX6bnwn7jCrMi2C2M0-12">
+          <mxGeometry x="0.6334" y="4" relative="1" as="geometry">
+            <mxPoint x="17" y="-68" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FfEX6bnwn7jCrMi2C2M0-16" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.082;exitY=0.238;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.013;entryY=0.673;entryDx=0;entryDy=0;entryPerimeter=0;curved=1;sketch=1;curveFitting=1;jiggle=2;" edge="1" parent="1" source="FfEX6bnwn7jCrMi2C2M0-1" target="FfEX6bnwn7jCrMi2C2M0-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="119" y="269" as="sourcePoint" />
+            <mxPoint x="106" y="301" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="70" y="260" />
+              <mxPoint x="40" y="286.44" />
+              <mxPoint x="70" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
